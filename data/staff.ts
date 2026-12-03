@@ -31,6 +31,12 @@ export const leadership: StaffMember[] = [
     initials: 'AB',
     bio: 'Anthony serves as the program\'s Digital Director, handling team photography, media day portraits, and the annual Little Quaker Yearbook presented to every family at the spring banquet.',
   },
+  {
+    name: 'Emma Maley',
+    title: 'Social Media Director',
+    initials: 'EM',
+    bio: 'Emma owns all of the Little Quakers social channels, video content, and overall strategy to grow program awareness. She drives the storytelling that connects alumni, families, and the broader Philadelphia community to the program.',
+  },
 ]
 
 export const coachingStaff: StaffMember[] = [
