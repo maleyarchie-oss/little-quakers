@@ -4,18 +4,16 @@ import { supabaseAdmin } from '@/lib/supabase'
 export const dynamic = 'force-dynamic'
 
 export async function GET() {
-  // TEMP: pull Nasir Grant's full registration record for the consent doc.
-  // Revert immediately after.
-  const { data, error } = await supabaseAdmin
-    .from('registrants')
-    .select('*')
-    .ilike('player_first_name', 'nasir%')
-    .ilike('player_last_name', 'grant%')
+  const { data, error, count } = await supabaseAdmin
+    .from('admin_users')
+    .select('id, name, username', { count: 'exact' })
 
   return NextResponse.json({
-    ok: !error,
+    connected: !error,
     error: error?.message || null,
-    count: data?.length || 0,
-    records: data || [],
+    count,
+    users: data?.map(u => ({ id: u.id, name: u.name, username: u.username })) || [],
+    url_set: !!process.env.NEXT_PUBLIC_SUPABASE_URL,
+    key_set: !!process.env.SUPABASE_SERVICE_ROLE_KEY,
   })
 }
