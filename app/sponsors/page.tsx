@@ -25,6 +25,7 @@ const SPONSORS: Sponsor[] = [
   { name: 'Monarch Elite Training Academy', url: 'https://www.monarchelitetraining.com', logo: '/sponsors/monarch.jpg' },
   { name: 'Shoreline Electric',     url: 'https://shorelineelect.com',     logo: '/sponsors/shoreline.jpg' },
   { name: "PaddyWhacks Bar & Grill", url: 'https://www.paddywhackspub.com', logo: '/sponsors/paddywhacks.png', darkBg: true },
+  { name: 'Believe & Achieve Foundation',   url: 'https://www.believeandachievefoundation.org', logo: '/sponsors/believe-achieve.png' },
 ]
 
 export default function SponsorsPage() {
