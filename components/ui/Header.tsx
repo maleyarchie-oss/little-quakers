@@ -15,6 +15,7 @@ const NAV_LINKS = [
   { href: '/calendar', label: 'Schedule' },
   { href: '/events', label: 'Events' },
   { href: '/blog', label: 'News' },
+  { href: '/sponsors', label: 'Sponsors' },
   { href: '/contact', label: 'Contact' },
 ]
 
