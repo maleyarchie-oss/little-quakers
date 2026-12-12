@@ -17,7 +17,7 @@ type Sponsor = {
 
 const SPONSORS: Sponsor[] = [
   { name: 'JKJ Insurance',          url: 'https://www.jkj.com',             logo: '/sponsors/jkj.jpg' },
-  { name: 'David Dodge',            url: 'https://www.drivedavid.com' },
+  { name: 'David Dodge',            url: 'https://www.drivedavid.com',       logo: '/sponsors/daviddodge.jpg' },
   { name: 'IFS Softeon',            url: 'https://www.softeon.com',         logo: '/sponsors/softeon.svg' },
   { name: '2nd Family Home Care',   url: 'https://2ndfamily.com',           logo: '/sponsors/2ndfamily.svg' },
   { name: 'Ehmke Manufacturing',    url: 'https://www.ehmkemanufacturing.com', logo: '/sponsors/ehmke.png' },
