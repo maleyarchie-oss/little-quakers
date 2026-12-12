@@ -22,7 +22,7 @@ const SPONSORS: Sponsor[] = [
   { name: '2nd Family Home Care',   url: 'https://2ndfamily.com',           logo: '/sponsors/2ndfamily.svg' },
   { name: 'Ehmke Manufacturing',    url: 'https://www.ehmkemanufacturing.com', logo: '/sponsors/ehmke.png' },
   { name: 'Shragher Chiropractic',  url: 'https://shragherchiropractic.com', logo: '/sponsors/shragher.png' },
-  { name: 'Monarch Elite Training Academy', url: 'https://www.monarchelitetraining.com' },
+  { name: 'Monarch Elite Training Academy', url: 'https://www.monarchelitetraining.com', logo: '/sponsors/monarch.jpg' },
   { name: 'Shoreline Electric',     url: 'https://shorelineelect.com',     logo: '/sponsors/shoreline.jpg' },
   { name: "PaddyWhacks Bar & Grill", url: 'https://www.paddywhackspub.com', logo: '/sponsors/paddywhacks.png', darkBg: true },
 ]
